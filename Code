@@ -1,0 +1,10 @@
+name = "Pankaj"
+age = "20"
+college = "IITB"
+
+print("Name:", name,age)
+print("Age:", age)
+print("College:", college)
+
+for i in range(5):
+    print("Line number",i)
